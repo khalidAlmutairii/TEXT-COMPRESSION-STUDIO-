@@ -1,21 +1,48 @@
-# Text Compression Studio 🚀
+======================================================================
+                  TEXT COMPRESSION STUDIO - README
+======================================================================
 
-A lightweight and efficient desktop application built in Python using **Tkinter** to demonstrate data compression using two foundational lossless algorithms: **Huffman Coding** and **Lempel-Ziv-Welch (LZW)**.
+1. PROJECT OVERVIEW
+-------------------
+Text Compression Studio is a Python desktop application designed to 
+demonstrate and evaluate data compression using two foundational 
+lossless algorithms:
+- Huffman Coding: A variable-length statistical compression scheme.
+- Lempel-Ziv-Welch (LZW): An adaptive dictionary-based sequence scheme.
 
-## ✨ Features
-* **Huffman Coding:** Implements a variable-length statistical compression scheme using a Min-Heap.
-* **LZW Compression:** Implements an adaptive, dictionary-based sequence scheme.
-* **Real-time Analytics:** Displays original text size, compressed size, byte structures, and calculation of compression ratio percentages.
-* **Lossless Decoding:** Ensures bit-perfect data restoration back to its original state.
-* **User-friendly GUI:** Simple, intuitive desktop interface for quick input and testing.
+The application allows users to input text, run the encoding engine, 
+view detailed compression statistics (including original/compressed sizes 
+and compression ratios), and perform flawless decoding back to the 
+original text.
 
-## 🛠️ Project Structure
-* `QA.py` — Core Huffman Coding engine.
-* `ui.py` — Core LZW compression engine.
-* `LZW.py` — Main Tkinter graphical user interface and controller wrapper.
+2. CORE FEATURES
+----------------
+- Standalone execution modules for both Huffman and LZW algorithms.
+- Custom GUI built with Tkinter for responsive input and output logging.
+- Real-time evaluation metrics displaying:
+  * Original text size in characters.
+  * Original and compressed size in bits/codes.
+  * Precise compression ratio percentage.
+- Bit-perfect reconstruction of the source strings upon decoding.
 
-## 🚀 How to Run
-1. Make sure you have Python 3.13+ installed.
-2. Clone the repository:
-   ```bash
-  git clone https://github.com/khalidAlmutairii/TEXT-COMPRESSION-STUDIO-.git
+3. PROJECT STRUCTURE
+--------------------
+- QA.py         : Core Huffman Coding implementation (heap queue & tree navigation).
+- ui.py         : Core LZW compression and expansion implementation.
+- LZW.py / App  : Main Tkinter graphical user interface and flow controller.
+
+4. SYSTEM REQUIREMENTS
+----------------------
+- Python 3.13 or higher.
+- Built-in Python standard libraries (Tkinter, heapq, collections). No external package dependencies required.
+
+5. HOW TO RUN THE APPLICATION
+-----------------------------
+1. Download or clone all project files into a single directory.
+2. Open a terminal or command prompt in that directory.
+3. Execute the main GUI module by running:
+   
+   python LZW.py
+
+4. Type or paste your text into the input field, select your preferred 
+   compression strategy, and click "Encode".
