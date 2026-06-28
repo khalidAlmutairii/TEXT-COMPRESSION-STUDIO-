@@ -18,4 +18,4 @@ A lightweight and efficient desktop application built in Python using **Tkinter*
 1. Make sure you have Python 3.13+ installed.
 2. Clone the repository:
    ```bash
-   git clone [https://github.com/khalidAlmutairii/TEXT-COMPRESSION-STUDIO-.git](https://github.com/khalidAlmutairii/TEXT-COMPRESSION-STUDIO-.git)
+  git clone https://github.com/khalidAlmutairii/TEXT-COMPRESSION-STUDIO-.git
